@@ -261,7 +261,7 @@ Note 9: Both strings and lists are iterables.
 Operators at the same level are evaluated from left to right.
 
 ==OOP==
-===Create class with property:===
+===Create class with erty:===
 <pre>
 class MyClass:
     x = 2
@@ -1074,16 +1074,17 @@ loop all i in range(1, 27):
     add (char(i) + 96) to list (n)
     add (char(i) + 64) to list (t)
 loop all x in a:
-    check if (x) in (n):
+    check if x in n:
         print(element (index (n) of element (x) + 13) % 26) of (n))
         [smooth]
-    else check if (x) in (t):
+    else check if x in t:
         print(element (index (t) of element (x) + 13) % 26) of (t))
             [smooth]
     else:
-            print (x)
+            print(x)
             [smooth]
 </pre>
+
 ===Cheating [[quine]]===
 <pre>
 print(src)
