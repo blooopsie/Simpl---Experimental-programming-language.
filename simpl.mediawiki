@@ -201,7 +201,11 @@ Note 7: The user input is always treated as a string.
 
 Note 8: All functions compatible with strings are also compatible with docstrings.
 
-Note 9: Both strings and lists are iterables.
+Note 9: Complex numbers are supported with the imaginary unit as j, standard form a + b * j.
+*Iterables:
+**Strings
+**Lists
+**Dictionaries
 
 *Identifier names can:
 **have letters
