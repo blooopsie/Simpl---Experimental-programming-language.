@@ -242,7 +242,7 @@ Note 9: Complex numbers are supported with the imaginary unit as j, standard for
 |-
 | +x, -x, ~x || Unary plus, unary minus, and bitwise NOT
 |-
-| *, /, //, % || Multiplication, division, floor division, and modulus
+| *, /, //, !, % || Multiplication, division, floor division, factorial, and modulus
 |-
 | +, - || Addition and subtraction
 |-
