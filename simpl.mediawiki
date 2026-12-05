@@ -265,7 +265,7 @@ Note 9: Complex numbers are supported with the imaginary unit as j, standard for
 Operators at the same level are evaluated from left to right.
 
 ==OOP==
-===Create class with erty:===
+===Create class with property:===
 <pre>
 class MyClass:
     x = 2
@@ -341,11 +341,11 @@ Lambda so that functions don't need to be attached to a name:
 <pre>
 lambda def args: func
 </pre>
-map() inputs a list and a lambda function, then returns a list.
+map() inputs an iterable and a lambda function, then returns an iterable.
 <pre>
 map([1, 2, 3, 4, 5], lambda def x: x ** x) # Returns [1, 4, 27, 256, 3125]
 </pre>
-filter() inputs a list and a lambda function that returns either True or False, then returns the list of all the elements that returned True. (order of the elements is unchanged)
+filter() inputs an iterable and a lambda function that returns either True or False, then returns the iterable containing all the elements that returned True (same type as input iterable). (order of the elements is unchanged)
 <pre>
 import module[str] as alias[s]
 filter(["Ava", "Bob", "Mary", "Daniel", "Patricia"], lambda def x: ord(s.firstalpha(x)) < 77) # Returns ["Ava", "Bob", "Daniel"]
@@ -830,18 +830,18 @@ Includes linefeeds:
 
 ===Primes using Erastothenes sieve===
  n = 1
- Primes = []
- add (2) to list (Primes)
- add (3) to list (Primes)
- add (5) to list (Primes)
- add (7) to list (Primes)
+ Primes = [2, 3, 5, 7]
  loop 99:
      check if n % 2 != 0:
          check if n % 3 != 0:
              check if n % 5 != 0:
                  check if n % 7 != 0:
                      add (n := n + 1) to list (Primes)
- remove (1) from list (Primes)
+ t = []
+ for x in Primes:
+     check if x != 1:
+         add (x) to list (t)
+ Primes = t
  loop all x in (Primes):
      print(x)
 
