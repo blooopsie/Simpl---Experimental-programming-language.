@@ -683,7 +683,16 @@ Or this:
 <pre>
 (cond) ? yes: (/*code*/) no: (/*code*/)
 </pre>
-
+== Regex ==
+Regex is possible in Simpl, with the same flavors as Python.
+{|class=wikitable
+! Command !! Definition
+|-
+| str.search(regex) || Search for the first instance of a pattern a string, returns True if found, else return False.
+|-
+| str.findall(regex) || Search for all instances of a pattern in a string, returns a list of the characters following the pattern. If no character is found following the pattern, return an empty list.
+|-
+|}
 == Examples ==
 === [[Hello, world!]] ===
  print("Hello, World!")
